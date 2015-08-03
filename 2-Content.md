@@ -20,7 +20,7 @@ So here's what you do:
 
 ## Posts
 
-Creating posts is exactly the same as it is with any other WordPress Theme. We added two different layouts though. So you can choose if youâ€™d like a sidebar or not.
+Creating posts is exactly the same as it is with any other WordPress Theme. We added two different layouts though. So you can choose if you'd like a sidebar or not.
 
 Uploading a post:
 
@@ -50,7 +50,4 @@ A featured post.
 
 This post will be displayed above the other posts at full-width. Imagine the possibilities. 
 
-In order for your post to be featured, you need to add the category `featured` within the categories section. Mark your best pieces of work with this category and see how people will start following you as mice followed the piper of Hamelin.
-
-The newest post (by date) within the featured category will be showcased as seen in this magnificent screenshot below.
-
+In order for your post to be featured, you need to set a specific category within the categories section. What category that is, will be set within the `Theme Cerebellum`. Mark your best pieces of work with this category and see how people will start following you as mice followed the piper of Hamelin.
