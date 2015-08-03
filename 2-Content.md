@@ -10,10 +10,10 @@ But since we like to write instructions, here it is:
 
 So here's what you do:
 
-1. Open the Folder you get, once you downloaded Blogster (same folder, you found these Docs in)
+1. Find the `demo_content.xml` file within this repo and download it.
 2. Then Log into the blog you want to fill with our demo content
 3. Install the WordPress Importer (`Tools` > `Importer`) for WordPress
-4. Then click on WordPress and locate the `demo_content.xml` file which comes with your download.
+4. Locate the downloaded `demo_content.xml` file.
 5. Before Submitting, make sure you check the little box to import attachments, otherwise you won't have the images we used.
 6. Upload the XML file and wait
 7. Enjoy even more fame!
