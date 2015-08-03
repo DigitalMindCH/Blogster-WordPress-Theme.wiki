@@ -63,7 +63,7 @@ Here we'll show you how you would go about doing a minimal change.
 
 In the example we changed the post titles from [Lato](https://www.google.com/fonts/specimen/Lato) (the sans-serif font used) to [Playfair Display](http://www.google.com/fonts/specimen/Playfair+Display) (the serif font used).
 
-<iframe src="http://www.youtube.com/embed/FRnc-Ur4xTA" frameborder="0" allowfullscreen></iframe>
+**Check out the [video](https://www.youtube.com/watch?v=FRnc-Ur4xTA) on how minimal changes are done**
 
 The overwrite you'll read about next, should also be placed within the custom (S)CSS section as well.
 
@@ -215,7 +215,7 @@ There are a few tools that will make customization easier.
 One of these being inspiration to create palettes. The best place we've found in the World Wide Web was [design seeds](http://design-seeds.com/). And to get those color codes really quickly, you might want to use a small [Add-On](https://addons.mozilla.org/en-US/firefox/addon/rainbow-color-tools/?src=search)(Firefox only - no bummer at all, since you all should be using it anyway)
 And to visualize the palettes a little bit better, we created a [CodePen](http://codepen.io/anon/pen/YPEPoQ?editors=010). You can mix your colors there and also see the defaults for the other two color schemes.
 
-<iframe src="https://www.youtube.com/embed/wIQAY-xFHts" frameborder="0" allowfullscreen></iframe>
+**[Video](https://www.youtube.com/watch?v=wIQAY-xFHts) on how the overwrite works**
 
 #### Fonts
 
@@ -225,9 +225,7 @@ Also provide some fallback standard typeface as well as a more generic fallback,
 
 When using another font, you want to make sure, that you actually link the webfont. For that you want to use the custom head markup section within the theme cerebellum. (You can of course also do the whole @font-face stuff if you know how (this requires some work within the template folders), but this method just saves a lot of time, and the selection offered by Google is  quite vast.)
 
-The following video will show you how to go about changing fonts with the overwrite kit.
-
-<iframe src="http://www.youtube.com/embed/GWr3J76a5rQ" frameborder="0" allowfullscreen></iframe>
+The following [video](https://www.youtube.com/watch?v=GWr3J76a5rQ) will show you how to go about changing fonts with the overwrite kit.
 
 ### Sass
 
