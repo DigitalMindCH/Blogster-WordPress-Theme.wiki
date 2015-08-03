@@ -16,9 +16,9 @@ The `General Tab` is the place to start your customization adventure. Start off 
 
 In the head markup section, you can easily place things like Google Webfonts links or whatever needs to be placed within the head-tags of your site.
 
-Custom CSS and JS are pretty self-explanatory, right? If not you probably should look at them as big blobs of nothingness, that you don't understand thus ignore and leave blank.
+The body markup section is good if you want to add things like AddThis to your blog that require you to add some code within the body.
 
-Also we've added a checkbox for you to make the **WordPress admin bar** visible again. We didn't like the fact, that it covers our menu, but if you like it, feel free to use it.
+Custom CSS and JS are pretty self-explanatory, right? If not you probably should look at them as big blobs of nothingness, that you don't understand thus ignore and leave blank.
 
 ### Header
 The `Header Tab` is what brings life to your site. And personality.
@@ -38,6 +38,8 @@ Paste your URLs and the icon will appear. Wizardry!
 
 Control what meta information should be displayed and make all kinds of decisions about the featured image display here.
 
+Also choose what the featured category should be for the home page and there is also some space for the addThis code on the page, if you want to include it.
+
 ### Footer
 Blogster comes with three footers. 
 
@@ -51,7 +53,7 @@ In the third footer you can add any text information you would like. Some prefer
 
 Changing the style is very easy. We included a custom CSS section where you can add any CSS you want. It also supports Sass, for all of you preprocessor-users out there (you are awesome!). Also this enables you to use our Overwrite Kit.
 
-For any changes you do, use the custom section within the Theme Options.
+For any changes you do, use the custom section within the Theme Options (or create a child theme, read [that part of the wiki first though](https://github.com/DigitalMindCH/Blogster-WordPress-Theme/wiki/4-Child-Theme).
 
 Do not place any CSS within the `style.css` file, because it will not be applied.
 
@@ -61,25 +63,23 @@ If that is not enough, feel free to check out our Sass folder, we did include it
 
 Here we'll show you how you would go about doing a minimal change.
 
-In the example we changed the post titles from [Lato](https://www.google.com/fonts/specimen/Lato) (the sans-serif font used) to [Playfair Display](http://www.google.com/fonts/specimen/Playfair+Display) (the serif font used).
+In the example we changed the post titles from [Lato](https://www.google.com/fonts/specimen/Lato) (the sans-serif font used) to [Playfair Display](http://www.google.com/fonts/specimen/Playfair+Display) (the serif font used). In case you want to change the fonts, we recommend the Font Overwrite kit.
 
 **Check out the [video](https://www.youtube.com/watch?v=FRnc-Ur4xTA) on how minimal changes are done**
 
 The overwrite you'll read about next, should also be placed within the custom (S)CSS section as well.
 
-### Overwrite Kit
+### Overwrite Kits
 
-Because we know a lot of people are uncomfortable with CSS, we've created a _Sass Overwrite Kit_. Sass? Yes.
+Because we know a lot of people are uncomfortable with CSS, we've created _Sass Overwrite Kits_. Sass? Yes.
 
 It may sound crazy to talk to all you guys who are afraid of CSS about Sass, but fear not. Sass is here to save the day, not give you nightmares (it is hauntingly awesome though).
 
 Sass is a CSS preprocessor. What this means for you is, that you can change a few variables and have the same effect as if you rewrote our complete stylesheet. You'll be done within minutes and feel like a total Sass pro. That's what Blogster does. It boosts your self-confidence.
 
-You absolutely want to feel like a stylesheet genius and personalize your theme even more? Then read on, you are about to uncover the secret of the Sass overwrite kit.
+You absolutely want to feel like a stylesheet genius and personalize your theme even more? Then read on, you are about to uncover the secret of the Sass overwrite kits.
 
-First off you need to locate our `overwrite_kit.scss` file which can be found within your downloaded folder.
-
-The Overwrite is a complete overwrite kit. You can use it to change fonts, colors, decide to show and hide certain elements etc. We'll cover them all.
+You find the color and font overwrite kits within this repo. Just copy their content, change the variables and paste them within the custom CSS section of the Theme Cerebellum.
 
 #### Colors
 The Color overwrite is what most of you will want. Even though we did create three different color schemes, we are aware, that not every taste can be satisfied with just three choices. So this overwrite opens up an infinity of choices. How’s that?
@@ -133,87 +133,13 @@ $nine:  invert($black);
 
 You can go here and change every color variable on it's own. By default every variable has a color from the palette. So this could be useful if you create a palette overwrite but find that the menu absolutely needs to be red and go ahead and change it up (but please don't use true red here, we do not take responsibility for any eye cancer causes).
 
-So that you know what everyone of this variables means, let's go right ahead into some dissection. Value as said before is always a color.
-
-So in the following section: The variables, some explanation above and the default value.
-
-```` scss
-// the border used throughout the template
-$line: 1px solid $one;
-
-// main body background color
-$bodybg: $two;
-
-// main font color
-$main_color: $three;
-
-// main link color
-$a_color: lighten($four, 15%);
-
-// color on mouseover
-$a_hover_color: $five;
-
-// title color and color on mouseover
-$main_title_color: $five;
-$main_title_hover_color: $one;
-
-// background and link color (on mouseover too) of the responsive navigation bar
-$togglenav_bg: $four;
-$togglenav_color: $eight;
-$togglenav_hover_color: $six;
-
-// Top Navigation Bar background and font color. Mouseover as well
-$tm_bg_color: $five;
-$tm_color: $eight;
-$tm_hover_color: darken($six, 10%);
-$tm_hover_bg: lighten($tm_bg_color, 10%);
-
-// Widget Title background and text color
-$widget_title_bar_bg: $bodybg;
-$widget_title_bar_color: $nine;
-
-// Read More Link Border, Background and Font color, in normal and mouseover state
-$rm_border_color: $four;
-$rm_background_color: $eight;
-$rm_hover_border_color: $seven;
-$rm_hover_background_color: $bodybg;
-
-// Featured Ribbon background and text color
-$ribbon_bg: $five;
-$ribbon_color: $eight;
-
-// Pagination Link stylings
-$pagination_color: $four;
-$pagination_border: 1px solid $five;
-$pagination_hover_color: $five;
-$pagination_hover_border_color: $seven;
-$pagination_current_border: 1px solid $one;
-$pagination_current_color: $four;
-
-// Background of the sidebar, when in off-canvas state
-$offcanvas_sidebar_bg: $eight;
-
-// Footer 2 (One Level Menu and Back to top link) background and color
-$foot_2_bg: $six;
-$foot_2_color: $nine;
-$foot_2_a_color: $four;
-$foot_2_a_hover_color: lighten($four, 20%);
-
-// Footer 3 (Copyright and social media)
-$foot_3_bg: $five;
-$foot_3_color: $eight;
-$foot_3_a_color: $six;
-$foot_3_a_hover_color: $eight;
-
-// Line color within the comment form
-$comment_input_highlight_color: $five;
-````
+The variable names should be pretty straight-forward, if you have a problem figuring out what a variable means, feel free to open an issue or send us an email.
 
 ##### Video
 There are a few tools that will make customization easier.
 
 One of these being inspiration to create palettes. The best place we've found in the World Wide Web was [design seeds](http://design-seeds.com/). And to get those color codes really quickly, you might want to use a small [Add-On](https://addons.mozilla.org/en-US/firefox/addon/rainbow-color-tools/?src=search)(Firefox only - no bummer at all, since you all should be using it anyway)
-And to visualize the palettes a little bit better, we created a [CodePen](http://codepen.io/anon/pen/YPEPoQ?editors=010). You can mix your colors there and also see the defaults for the other two color schemes.
+And to visualize the palettes a little bit better, we created a [CodePen](http://codepen.io/mynimi/pen/oXJyVm?editors=010). You can mix your colors there and also see the defaults for the other two color schemes.
 
 **[Video](https://www.youtube.com/watch?v=wIQAY-xFHts) on how the overwrite works**
 
@@ -223,7 +149,7 @@ The theme uses two different fonts. One of them is a serif font the other a sans
 
 Also provide some fallback standard typeface as well as a more generic fallback, if the second font fails as well.
 
-When using another font, you want to make sure, that you actually link the webfont. For that you want to use the custom head markup section within the theme cerebellum. (You can of course also do the whole @font-face stuff if you know how (this requires some work within the template folders), but this method just saves a lot of time, and the selection offered by Google is  quite vast.)
+When using another font, you want to make sure, that you actually link the Webfont. For that you want to use the custom head markup section within the theme cerebellum. (You can of course also do the whole @font-face stuff if you know how (this requires some work within the template folders), but this method just saves a lot of time, and the selection offered by Google is  quite vast.)
 
 The following [video](https://www.youtube.com/watch?v=GWr3J76a5rQ) will show you how to go about changing fonts with the overwrite kit.
 
